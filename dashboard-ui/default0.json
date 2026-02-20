@@ -1,0 +1,1 @@
+[{"name": "Preheat", "temp": 150, "time": 90}, {"name": "Soak", "temp": 180, "time": 60}, {"name": "Reflow", "temp": 235, "time": 40}, {"name": "Cooling", "temp": 50, "time": 60}]

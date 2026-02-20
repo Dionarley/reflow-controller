@@ -1,0 +1,16 @@
+[project]
+name = "reflow-controller"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pyserial>=3.5",
+    "simple-pid>=2.0.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "dashboard-ui",
+]
